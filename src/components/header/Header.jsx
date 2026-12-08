@@ -7,7 +7,7 @@ const Header = () => {
         <header className="header reveal-item">
           <div>
             <h1>Максим Замолин</h1>
-            <h2 className="subtitle">Frontend разработчик</h2>
+            <h2 className="subtitle">Frontend-разработчик</h2>
             <Navbar />
           </div>
           <Social />
