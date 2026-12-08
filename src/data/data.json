@@ -20,10 +20,60 @@
       "id": 1,
       "title": "Интернет магазин брэнда одежды",
       "description": "Разработка визуальной части магазина по макету из Figma для последующей интеграции в React и с бэком. Весь код разбит по компонентам. На гите представлена как чистая верстка, так и интегрированная в React.",
-      "image": "/images/projects/onlyloveonline.png",
-      "stack": ["HTML", "CSS", "Figma", "React"],
+      "image": "/images/projects/onlyloveonline.webp",
+      "stack": ["HTML", "CSS", "Figma", "React", "Docker"],
       "link": "",
       "github": "https://github.com/maxzamolin/clothing-store",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Сервис поиска работы для моряков",
+      "description": "Верстка макетов. Доработка и поддержка после интеграции на symphony. Работа с twig шаблонами.",
+      "image": "/images/projects/crew.webp",
+      "stack": ["HTML", "SASS", "Symphony", "Twig"],
+      "link": "",
+      "github": "https://crewonboard.net/",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Интернет магазин запчастей",
+      "description": "Верстка макетов по Figma. Интеграция макетов в CMS с использованием PHP. Последующая поддержка сайта.",
+      "image": "/images/projects/ht.webp",
+      "stack": ["HTML", "LESS", "Figma", "PHP", "CMS"],
+      "link": "",
+      "github": "https://xn--h1aekocme.xn--p1ai/",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Застройщик",
+      "description": "Верстка макетов по Figma. Интеграция макетов в CMS с использованием PHP. Работа с svg для выделения планировок и этажей. Последующая поддержка сайта.",
+      "image": "/images/projects/sd.webp",
+      "stack": ["HTML", "LESS", "Figma", "PHP", "CMS"],
+      "link": "",
+      "github": "https://sd-nn.ru//",
+      "featured": true
+    },
+    {
+      "id": 5,
+      "title": "Landing",
+      "description": "Лэндинг для школы прыжков с парашютом. Верстка макетов по Figma. Интеграция макетов в CMS с использованием PHP.",
+      "image": "/images/projects/dz.webp",
+      "stack": ["HTML", "LESS", "Figma", "PHP", "CMS"],
+      "link": "",
+      "github": "https://dz-istomino.ru/",
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Организация",
+      "description": "Верстка макетов по Figma. Интеграция макетов в CMS с использованием PHP. Последующая поддержка.",
+      "image": "/images/projects/np.webp",
+      "stack": ["HTML", "LESS", "Figma", "PHP", "CMS"],
+      "link": "",
+      "github": "https://npat.ru/",
       "featured": true
     }
   ]

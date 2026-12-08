@@ -13,7 +13,7 @@ const Projects = () => {
                     </div>
                     <div className="group-body">
                         <h3>
-                            <a href={project.github} target="_blank">{project.title}</a>
+                            <a href={project.github} target="_blank" rel="nofollow noopener noreferrer">{project.title}<span className="inset"></span></a>
                         </h3>
                         <p>{project.description}</p>
                         <ul className="skils">

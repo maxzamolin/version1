@@ -109,6 +109,18 @@ a {
   border-radius: .25rem;
 }
 
+.group-body h3 a {
+  color: var(--heading-color);
+}
+
+.group-body .inset {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
 .skils {
   display: flex;
   align-items: center;

@@ -8,7 +8,6 @@ const Header = () => {
           <div>
             <h1>Максим Замолин</h1>
             <h2 className="subtitle">Frontend разработчик</h2>
-            <p>Я создаю чистые и адаптивные веб интерфейсы.</p>
             <Navbar />
           </div>
           <Social />
