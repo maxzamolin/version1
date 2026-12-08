@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/static/css/main.a7fd9c73.css",
-    "main.js": "/static/js/main.cd1dc6d6.js",
+    "main.js": "/static/js/main.b5b7d3cb.js",
     "static/media/onlyloveonline.png": "/static/media/onlyloveonline.a7ec9c54a26fb2f0233c.png",
     "static/media/zamolin-maksim.pdf": "/static/media/zamolin-maksim.8f760dffc698a9ca6ec6.pdf",
     "index.html": "/index.html",
     "main.a7fd9c73.css.map": "/static/css/main.a7fd9c73.css.map",
-    "main.cd1dc6d6.js.map": "/static/js/main.cd1dc6d6.js.map"
+    "main.b5b7d3cb.js.map": "/static/js/main.b5b7d3cb.js.map"
   },
   "entrypoints": [
     "static/css/main.a7fd9c73.css",
-    "static/js/main.cd1dc6d6.js"
+    "static/js/main.b5b7d3cb.js"
   ]
 }
