@@ -1,5 +1,4 @@
 import './navbar.css';
-import { NavHashLink } from 'react-router-hash-link';
 import { useActiveSection } from '../../hooks/useActiveSection';
 
 const Navbar = () => {
@@ -8,22 +7,22 @@ const Navbar = () => {
         <nav className='navbar'>
             <ul>
                 <li>
-                    <NavHashLink className={activeSection == 'about' ? 'selected' : ''} smooth to="/#about">
+                    <a className={activeSection == 'about' ? 'selected' : ''} href="/#about">
                         <span></span>
                         <span>Обо мне</span>
-                    </NavHashLink> 
+                    </a> 
                 </li>
                 <li>
-                    <NavHashLink className={activeSection == 'experience' ? 'selected' : ''} smooth to="/#experience">
+                    <a className={activeSection == 'experience' ? 'selected' : ''} href="/#experience">
                         <span></span>
                         <span>Опыт работы</span>
-                    </NavHashLink>
+                    </a>
                 </li>
                 <li>
-                    <NavHashLink className={activeSection == 'projects' ? 'selected' : ''} smooth to="/#projects">
+                    <a className={activeSection == 'projects' ? 'selected' : ''} href="/#projects">
                         <span></span>
                         <span>Проекты</span>
-                    </NavHashLink>
+                    </a>
                 </li>
             </ul>
         </nav>
