@@ -1,5 +1,4 @@
 import './navbar.css';
-import { useLocation } from 'react-router-dom';
 import { NavHashLink } from 'react-router-hash-link';
 import { useActiveSection } from '../../hooks/useActiveSection';
 

@@ -1,4 +1,3 @@
-import onlyloveonline from '../../assets/images/projects/onlyloveonline.png';
 import data from '../../data/data.json';
 
 const Projects = () => {
@@ -16,7 +15,7 @@ const Projects = () => {
                             <a href={project.github} target="_blank" rel="nofollow noopener noreferrer">{project.title}<span className="inset"></span></a>
                         </h3>
                         <p>{project.description}</p>
-                        <ul className="skils">
+                        <ul className="skills">
                             {project.stack.map((tech) => (
                                 <li className="skill" key={tech}>{tech}</li>
                             ))}
